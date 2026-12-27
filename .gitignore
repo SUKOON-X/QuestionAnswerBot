@@ -1,0 +1,19 @@
+
+#Environment Variables
+backend/.env
+backend/.env.*
+
+frontend/.env
+frontend/.env.*
+
+#Virtual Environment
+backend/.venv/
+backend/venv/
+
+# Python Bytecode and Cache Files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Gitignore
+frontend/.gitignore
