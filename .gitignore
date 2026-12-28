@@ -17,3 +17,10 @@ __pycache__/
 
 # Gitignore
 frontend/.gitignore
+
+# Keep the documented example available.
+backend/.env.example
+
+
+backend/pyproject.toml
+backend/uv.lock
